@@ -1,0 +1,161 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body general */
+body {
+  background: #f2f2f2;
+  padding: 30px;
+}
+
+/* Contenedor principal */
+.layout {
+  display: flex;
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+  max-width: 1100px;
+  margin: auto;
+  background: #1f2933;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+header h2 {
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+/* Links tipo botones */
+.Ventanas a {
+  margin: 10px;
+  text-decoration: none;
+  color: white;
+  background: #3b82f6;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.Ventanas a:hover {
+  background: #2563eb;
+}
+
+/* Columna izquierda */
+.left {
+  width: 30%;
+  background: #e5e7eb;
+  padding: 20px;
+}
+
+.left img {
+  display: block;
+  margin: auto;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* Columna derecha */
+.right {
+  width: 70%;
+  padding: 30px;
+}
+
+/* Títulos */
+h2 {
+  color: #1f2933;
+  margin: 15px 0 10px;
+  border-bottom: 2px solid #3b82f6;
+  padding-bottom: 5px;
+}
+
+/* Listas */
+ol {
+  margin-left: 15px;
+  margin-bottom: 10px;
+}
+
+ol li {
+  margin-bottom: 5px;
+}
+
+/* Párrafos */
+p {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* Tabla experiencia */
+table {
+  width: 1100px;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #1f2933;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  vertical-align: top;
+}
+
+td ul {
+  list-style: disc;
+  margin-left: 20px;
+  margin-bottom: 5px;
+}
+
+/* Caption */
+caption h2 {
+  margin: 20px 0;
+}
+
+/* Responsive (celular) */
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+
+  table {
+    width: 100%;
+    font-size: 12px;
+  }
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 10px;
+    vertical-align: top;
+    text-align: left;
+    word-wrap: break-word;
+    white-space: normal;
+}
